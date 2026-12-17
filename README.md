@@ -23,7 +23,7 @@ drivers to FreeRTOS applications.
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 ### [STM32 Fingerprint Door Lock](https://github.com/whyntcs2/BTL_HTNN1)
 `C` `STM32F103` `FreeRTOS` `STM32 SPL` `ESP32-C3` `UART` `I2C` `PWM`
 
